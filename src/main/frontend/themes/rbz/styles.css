@@ -1,0 +1,78 @@
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/Other/CascadeStyleSheet.css to edit this template
+*/
+/* 
+    Created on : Apr 23, 2026, 2:19:55 PM
+    Author     : Chatwel Ncube
+*/
+:host {
+    --lumo-primary-color: #001f3f; /* Navy blue */
+    --lumo-primary-text-color: #001f3f;
+    --lumo-error-color: #b71c1c; /* Red accent for errors */
+    --lumo-border-radius: 6px;
+    --lumo-font-family: "Arial", sans-serif;
+    background-color: white;
+}
+
+
+
+h1 {
+    color: #001f3f; /* Navy heading */
+    font-weight: bold;
+    border-bottom: 3px solid #d4af37; /* Gold underline */
+    padding-bottom: 8px;
+}
+
+vaadin-login-form {
+    background-color: #ffffff;
+    border: 2px solid #d4af37; /* Gold border */
+    border-radius: 10px;
+    padding: 25px;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+vaadin-button {
+    background-color: #001f3f; /* Navy button */
+    color: #ffffff;
+    font-weight: bold;
+    border: 2px solid #d4af37; /* Gold outline */
+}
+
+vaadin-button:hover {
+    background-color: #003366; /* lighter navy on hover */
+    border-color: #ffd700; /* brighter gold hover */
+}
+
+.rbz-logo {
+    
+    width: 10%;   /* half of container width */
+    height: auto; /* maintain aspect ratio */
+    display: block;
+    margin: 0 auto; /* center horizontally */
+}
+
+.footer {
+    text-align: center;
+    color: #001f3f;        /* Navy text */
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+vaadin-login-form::part(form-title) {
+    text-align: center;   /* Center the form title */
+    color: #001f3f;       /* Navy blue */
+    font-weight: bold;
+}
+
+vaadin-login-form::part(username-field)::before {
+  font-family: "vaadin-icons";
+  content: "\e901"; /* USER icon code */
+  margin-right: 8px;
+}
+
+vaadin-login-form::part(password-field)::before {
+  font-family: "vaadin-icons";
+  content: "\e908"; /* KEY icon code */
+  margin-right: 8px;
+}
